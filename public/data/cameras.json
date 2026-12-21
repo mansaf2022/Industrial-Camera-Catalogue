@@ -68903,42 +68903,10 @@
   "notes": "Laser profiler head \"regular\", lens 6/36 (group 6/xx). Lens-level data from the official technical-data table: working distance 65-220 mm, measuring range (FOV width) 75-185 mm, lateral resolution 60-150 um, vertical (Z) resolution 10-50 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-regular-12-xx-6-38",
-  "brand": "vision-components",
-  "family": "VC nano 3D-Z regular",
-  "model": "VC nano 3D-Z regular 6/38",
-  "category": "3d-profiler",
-  "status": "current",
-  "line_rate_khz": 2,
-  "interface": [
-   "Gigabit Ethernet"
-  ],
-  "clearance_mm": 110,
-  "range_mm": 265,
-  "fov_near_mm": [
-   140
-  ],
-  "fov_far_mm": [
-   325
-  ],
-  "res_x_um": [
-   110,
-   260
-  ],
-  "res_z_um": [
-   20,
-   70
-  ],
-  "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
-  "checked": "2026-12-21",
-  "verify": false,
-  "notes": "Laser profiler head \"regular\", lens 6/38 (group 12/xx). Lens-level data from the official technical-data table: working distance 110-375 mm, measuring range (FOV width) 140-325 mm, lateral resolution 110-260 um, vertical (Z) resolution 20-70 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
- },
- {
   "id": "vision-components-vc-nano-3d-z-regular-6-xx-6-38",
   "brand": "vision-components",
   "family": "VC nano 3D-Z regular",
-  "model": "VC nano 3D-Z regular 6/38",
+  "model": "VC nano 3D-Z regular 6/38 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -68967,42 +68935,42 @@
   "notes": "Laser profiler head \"regular\", lens 6/38 (group 6/xx). Lens-level data from the official technical-data table: working distance 60-195 mm, measuring range (FOV width) 70-165 mm, lateral resolution 60-140 um, vertical (Z) resolution 10-40 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-regular-12-xx-6-40",
+  "id": "vision-components-vc-nano-3d-z-regular-12-xx-6-38",
   "brand": "vision-components",
   "family": "VC nano 3D-Z regular",
-  "model": "VC nano 3D-Z regular 6/40",
+  "model": "VC nano 3D-Z regular 6/38 (group 12/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
   "interface": [
    "Gigabit Ethernet"
   ],
-  "clearance_mm": 105,
-  "range_mm": 235,
+  "clearance_mm": 110,
+  "range_mm": 265,
   "fov_near_mm": [
-   135
+   140
   ],
   "fov_far_mm": [
-   295
+   325
   ],
   "res_x_um": [
    110,
-   240
+   260
   ],
   "res_z_um": [
    20,
-   60
+   70
   ],
   "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
   "checked": "2026-12-21",
   "verify": false,
-  "notes": "Laser profiler head \"regular\", lens 6/40 (group 12/xx). Lens-level data from the official technical-data table: working distance 105-340 mm, measuring range (FOV width) 135-295 mm, lateral resolution 110-240 um, vertical (Z) resolution 20-60 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+  "notes": "Laser profiler head \"regular\", lens 6/38 (group 12/xx). Lens-level data from the official technical-data table: working distance 110-375 mm, measuring range (FOV width) 140-325 mm, lateral resolution 110-260 um, vertical (Z) resolution 20-70 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-regular-6-xx-6-40",
   "brand": "vision-components",
   "family": "VC nano 3D-Z regular",
-  "model": "VC nano 3D-Z regular 6/40",
+  "model": "VC nano 3D-Z regular 6/40 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69031,42 +68999,42 @@
   "notes": "Laser profiler head \"regular\", lens 6/40 (group 6/xx). Lens-level data from the official technical-data table: working distance 55-175 mm, measuring range (FOV width) 70-150 mm, lateral resolution 60-120 um, vertical (Z) resolution 10-30 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-regular-12-xx-6-42",
+  "id": "vision-components-vc-nano-3d-z-regular-12-xx-6-40",
   "brand": "vision-components",
   "family": "VC nano 3D-Z regular",
-  "model": "VC nano 3D-Z regular 6/42",
+  "model": "VC nano 3D-Z regular 6/40 (group 12/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
   "interface": [
    "Gigabit Ethernet"
   ],
-  "clearance_mm": 95,
-  "range_mm": 215,
+  "clearance_mm": 105,
+  "range_mm": 235,
   "fov_near_mm": [
    135
   ],
   "fov_far_mm": [
-   275
+   295
   ],
   "res_x_um": [
    110,
-   220
+   240
   ],
   "res_z_um": [
    20,
-   50
+   60
   ],
   "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
   "checked": "2026-12-21",
   "verify": false,
-  "notes": "Laser profiler head \"regular\", lens 6/42 (group 12/xx). Lens-level data from the official technical-data table: working distance 95-310 mm, measuring range (FOV width) 135-275 mm, lateral resolution 110-220 um, vertical (Z) resolution 20-50 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+  "notes": "Laser profiler head \"regular\", lens 6/40 (group 12/xx). Lens-level data from the official technical-data table: working distance 105-340 mm, measuring range (FOV width) 135-295 mm, lateral resolution 110-240 um, vertical (Z) resolution 20-60 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-regular-6-xx-6-42",
   "brand": "vision-components",
   "family": "VC nano 3D-Z regular",
-  "model": "VC nano 3D-Z regular 6/42",
+  "model": "VC nano 3D-Z regular 6/42 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69093,6 +69061,38 @@
   "checked": "2026-12-21",
   "verify": false,
   "notes": "Laser profiler head \"regular\", lens 6/42 (group 6/xx). Lens-level data from the official technical-data table: working distance 50-160 mm, measuring range (FOV width) 70-140 mm, lateral resolution 60-120 um, vertical (Z) resolution 10-30 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+ },
+ {
+  "id": "vision-components-vc-nano-3d-z-regular-12-xx-6-42",
+  "brand": "vision-components",
+  "family": "VC nano 3D-Z regular",
+  "model": "VC nano 3D-Z regular 6/42 (group 12/xx)",
+  "category": "3d-profiler",
+  "status": "current",
+  "line_rate_khz": 2,
+  "interface": [
+   "Gigabit Ethernet"
+  ],
+  "clearance_mm": 95,
+  "range_mm": 215,
+  "fov_near_mm": [
+   135
+  ],
+  "fov_far_mm": [
+   275
+  ],
+  "res_x_um": [
+   110,
+   220
+  ],
+  "res_z_um": [
+   20,
+   50
+  ],
+  "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
+  "checked": "2026-12-21",
+  "verify": false,
+  "notes": "Laser profiler head \"regular\", lens 6/42 (group 12/xx). Lens-level data from the official technical-data table: working distance 95-310 mm, measuring range (FOV width) 135-275 mm, lateral resolution 110-220 um, vertical (Z) resolution 20-50 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-regular-12-xx-6-44",
@@ -69287,42 +69287,10 @@
   "notes": "Laser profiler head \"xlarge\", lens 8/28 (group 6/xx). Lens-level data from the official technical-data table: working distance 305-890 mm, measuring range (FOV width) 220-555 mm, lateral resolution 180-440 um, vertical (Z) resolution 30-170 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-30",
-  "brand": "vision-components",
-  "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/30",
-  "category": "3d-profiler",
-  "status": "current",
-  "line_rate_khz": 2,
-  "interface": [
-   "Gigabit Ethernet"
-  ],
-  "clearance_mm": 465,
-  "range_mm": 820,
-  "fov_near_mm": [
-   345
-  ],
-  "fov_far_mm": [
-   810
-  ],
-  "res_x_um": [
-   280,
-   640
-  ],
-  "res_z_um": [
-   40,
-   220
-  ],
-  "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
-  "checked": "2026-12-21",
-  "verify": false,
-  "notes": "Laser profiler head \"xlarge\", lens 8/30 (group 12/xx). Lens-level data from the official technical-data table: working distance 465-1285 mm, measuring range (FOV width) 345-810 mm, lateral resolution 280-640 um, vertical (Z) resolution 40-220 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
- },
- {
   "id": "vision-components-vc-nano-3d-z-xlarge-6-xx-8-30",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/30",
+  "model": "VC nano 3D-Z xlarge 8/30 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69351,42 +69319,42 @@
   "notes": "Laser profiler head \"xlarge\", lens 8/30 (group 6/xx). Lens-level data from the official technical-data table: working distance 285-780 mm, measuring range (FOV width) 210-495 mm, lateral resolution 170-390 um, vertical (Z) resolution 30-130 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-32",
+  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-30",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/32",
+  "model": "VC nano 3D-Z xlarge 8/30 (group 12/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
   "interface": [
    "Gigabit Ethernet"
   ],
-  "clearance_mm": 430,
-  "range_mm": 710,
+  "clearance_mm": 465,
+  "range_mm": 820,
   "fov_near_mm": [
-   330
+   345
   ],
   "fov_far_mm": [
-   730
+   810
   ],
   "res_x_um": [
-   270,
-   580
+   280,
+   640
   ],
   "res_z_um": [
    40,
-   180
+   220
   ],
   "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
   "checked": "2026-12-21",
   "verify": false,
-  "notes": "Laser profiler head \"xlarge\", lens 8/32 (group 12/xx). Lens-level data from the official technical-data table: working distance 430-1140 mm, measuring range (FOV width) 330-730 mm, lateral resolution 270-580 um, vertical (Z) resolution 40-180 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+  "notes": "Laser profiler head \"xlarge\", lens 8/30 (group 12/xx). Lens-level data from the official technical-data table: working distance 465-1285 mm, measuring range (FOV width) 345-810 mm, lateral resolution 280-640 um, vertical (Z) resolution 40-220 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-xlarge-6-xx-8-32",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/32",
+  "model": "VC nano 3D-Z xlarge 8/32 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69415,42 +69383,42 @@
   "notes": "Laser profiler head \"xlarge\", lens 8/32 (group 6/xx). Lens-level data from the official technical-data table: working distance 265-695 mm, measuring range (FOV width) 200-440 mm, lateral resolution 160-350 um, vertical (Z) resolution 30-110 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-34",
+  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-32",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/34",
+  "model": "VC nano 3D-Z xlarge 8/32 (group 12/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
   "interface": [
    "Gigabit Ethernet"
   ],
-  "clearance_mm": 405,
-  "range_mm": 615,
+  "clearance_mm": 430,
+  "range_mm": 710,
   "fov_near_mm": [
-   320
+   330
   ],
   "fov_far_mm": [
-   660
+   730
   ],
   "res_x_um": [
-   260,
-   520
+   270,
+   580
   ],
   "res_z_um": [
    40,
-   150
+   180
   ],
   "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
   "checked": "2026-12-21",
   "verify": false,
-  "notes": "Laser profiler head \"xlarge\", lens 8/34 (group 12/xx). Lens-level data from the official technical-data table: working distance 405-1020 mm, measuring range (FOV width) 320-660 mm, lateral resolution 260-520 um, vertical (Z) resolution 40-150 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+  "notes": "Laser profiler head \"xlarge\", lens 8/32 (group 12/xx). Lens-level data from the official technical-data table: working distance 430-1140 mm, measuring range (FOV width) 330-730 mm, lateral resolution 270-580 um, vertical (Z) resolution 40-180 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-xlarge-6-xx-8-34",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/34",
+  "model": "VC nano 3D-Z xlarge 8/34 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69479,42 +69447,42 @@
   "notes": "Laser profiler head \"xlarge\", lens 8/34 (group 6/xx). Lens-level data from the official technical-data table: working distance 245-620 mm, measuring range (FOV width) 195-400 mm, lateral resolution 160-320 um, vertical (Z) resolution 30-90 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-36",
+  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-34",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/36",
+  "model": "VC nano 3D-Z xlarge 8/34 (group 12/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
   "interface": [
    "Gigabit Ethernet"
   ],
-  "clearance_mm": 375,
-  "range_mm": 550,
+  "clearance_mm": 405,
+  "range_mm": 615,
   "fov_near_mm": [
-   310
+   320
   ],
   "fov_far_mm": [
-   605
+   660
   ],
   "res_x_um": [
-   250,
-   480
+   260,
+   520
   ],
   "res_z_um": [
    40,
-   120
+   150
   ],
   "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
   "checked": "2026-12-21",
   "verify": false,
-  "notes": "Laser profiler head \"xlarge\", lens 8/36 (group 12/xx). Lens-level data from the official technical-data table: working distance 375-925 mm, measuring range (FOV width) 310-605 mm, lateral resolution 250-480 um, vertical (Z) resolution 40-120 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+  "notes": "Laser profiler head \"xlarge\", lens 8/34 (group 12/xx). Lens-level data from the official technical-data table: working distance 405-1020 mm, measuring range (FOV width) 320-660 mm, lateral resolution 260-520 um, vertical (Z) resolution 40-150 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-xlarge-6-xx-8-36",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/36",
+  "model": "VC nano 3D-Z xlarge 8/36 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69543,42 +69511,42 @@
   "notes": "Laser profiler head \"xlarge\", lens 8/36 (group 6/xx). Lens-level data from the official technical-data table: working distance 230-565 mm, measuring range (FOV width) 190-370 mm, lateral resolution 150-290 um, vertical (Z) resolution 20-80 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-38",
+  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-36",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/38",
+  "model": "VC nano 3D-Z xlarge 8/36 (group 12/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
   "interface": [
    "Gigabit Ethernet"
   ],
-  "clearance_mm": 350,
-  "range_mm": 490,
+  "clearance_mm": 375,
+  "range_mm": 550,
   "fov_near_mm": [
-   300
+   310
   ],
   "fov_far_mm": [
-   560
+   605
   ],
   "res_x_um": [
-   240,
-   440
+   250,
+   480
   ],
   "res_z_um": [
    40,
-   110
+   120
   ],
   "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
   "checked": "2026-12-21",
   "verify": false,
-  "notes": "Laser profiler head \"xlarge\", lens 8/38 (group 12/xx). Lens-level data from the official technical-data table: working distance 350-840 mm, measuring range (FOV width) 300-560 mm, lateral resolution 240-440 um, vertical (Z) resolution 40-110 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+  "notes": "Laser profiler head \"xlarge\", lens 8/36 (group 12/xx). Lens-level data from the official technical-data table: working distance 375-925 mm, measuring range (FOV width) 310-605 mm, lateral resolution 250-480 um, vertical (Z) resolution 40-120 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-xlarge-6-xx-8-38",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/38",
+  "model": "VC nano 3D-Z xlarge 8/38 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69607,42 +69575,42 @@
   "notes": "Laser profiler head \"xlarge\", lens 8/38 (group 6/xx). Lens-level data from the official technical-data table: working distance 215-510 mm, measuring range (FOV width) 185-340 mm, lateral resolution 150-270 um, vertical (Z) resolution 20-70 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-40",
+  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-38",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/40",
+  "model": "VC nano 3D-Z xlarge 8/38 (group 12/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
   "interface": [
    "Gigabit Ethernet"
   ],
-  "clearance_mm": 325,
-  "range_mm": 445,
+  "clearance_mm": 350,
+  "range_mm": 490,
   "fov_near_mm": [
-   295
+   300
   ],
   "fov_far_mm": [
-   520
+   560
   ],
   "res_x_um": [
    240,
-   410
+   440
   ],
   "res_z_um": [
-   30,
-   90
+   40,
+   110
   ],
   "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
   "checked": "2026-12-21",
   "verify": false,
-  "notes": "Laser profiler head \"xlarge\", lens 8/40 (group 12/xx). Lens-level data from the official technical-data table: working distance 325-770 mm, measuring range (FOV width) 295-520 mm, lateral resolution 240-410 um, vertical (Z) resolution 30-90 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+  "notes": "Laser profiler head \"xlarge\", lens 8/38 (group 12/xx). Lens-level data from the official technical-data table: working distance 350-840 mm, measuring range (FOV width) 300-560 mm, lateral resolution 240-440 um, vertical (Z) resolution 40-110 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-xlarge-6-xx-8-40",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/40",
+  "model": "VC nano 3D-Z xlarge 8/40 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69671,42 +69639,42 @@
   "notes": "Laser profiler head \"xlarge\", lens 8/40 (group 6/xx). Lens-level data from the official technical-data table: working distance 200-470 mm, measuring range (FOV width) 180-315 mm, lateral resolution 150-250 um, vertical (Z) resolution 20-60 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-42",
+  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-40",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/42",
+  "model": "VC nano 3D-Z xlarge 8/40 (group 12/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
   "interface": [
    "Gigabit Ethernet"
   ],
-  "clearance_mm": 305,
-  "range_mm": 400,
+  "clearance_mm": 325,
+  "range_mm": 445,
   "fov_near_mm": [
-   285
+   295
   ],
   "fov_far_mm": [
-   485
+   520
   ],
   "res_x_um": [
-   230,
-   390
+   240,
+   410
   ],
   "res_z_um": [
    30,
-   80
+   90
   ],
   "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
   "checked": "2026-12-21",
   "verify": false,
-  "notes": "Laser profiler head \"xlarge\", lens 8/42 (group 12/xx). Lens-level data from the official technical-data table: working distance 305-705 mm, measuring range (FOV width) 285-485 mm, lateral resolution 230-390 um, vertical (Z) resolution 30-80 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+  "notes": "Laser profiler head \"xlarge\", lens 8/40 (group 12/xx). Lens-level data from the official technical-data table: working distance 325-770 mm, measuring range (FOV width) 295-520 mm, lateral resolution 240-410 um, vertical (Z) resolution 30-90 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-xlarge-6-xx-8-42",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/42",
+  "model": "VC nano 3D-Z xlarge 8/42 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69735,42 +69703,42 @@
   "notes": "Laser profiler head \"xlarge\", lens 8/42 (group 6/xx). Lens-level data from the official technical-data table: working distance 185-430 mm, measuring range (FOV width) 175-295 mm, lateral resolution 140-240 um, vertical (Z) resolution 20-50 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
-  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-44",
+  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-42",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/44",
+  "model": "VC nano 3D-Z xlarge 8/42 (group 12/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
   "interface": [
    "Gigabit Ethernet"
   ],
-  "clearance_mm": 280,
-  "range_mm": 370,
+  "clearance_mm": 305,
+  "range_mm": 400,
   "fov_near_mm": [
-   280
+   285
   ],
   "fov_far_mm": [
-   460
+   485
   ],
   "res_x_um": [
-   220,
-   360
+   230,
+   390
   ],
   "res_z_um": [
    30,
-   70
+   80
   ],
   "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
   "checked": "2026-12-21",
   "verify": false,
-  "notes": "Laser profiler head \"xlarge\", lens 8/44 (group 12/xx). Lens-level data from the official technical-data table: working distance 280-650 mm, measuring range (FOV width) 280-460 mm, lateral resolution 220-360 um, vertical (Z) resolution 30-70 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+  "notes": "Laser profiler head \"xlarge\", lens 8/42 (group 12/xx). Lens-level data from the official technical-data table: working distance 305-705 mm, measuring range (FOV width) 285-485 mm, lateral resolution 230-390 um, vertical (Z) resolution 30-80 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-xlarge-6-xx-8-44",
   "brand": "vision-components",
   "family": "VC nano 3D-Z xlarge",
-  "model": "VC nano 3D-Z xlarge 8/44",
+  "model": "VC nano 3D-Z xlarge 8/44 (group 6/xx)",
   "category": "3d-profiler",
   "status": "current",
   "line_rate_khz": 2,
@@ -69797,6 +69765,38 @@
   "checked": "2026-12-21",
   "verify": false,
   "notes": "Laser profiler head \"xlarge\", lens 8/44 (group 6/xx). Lens-level data from the official technical-data table: working distance 175-395 mm, measuring range (FOV width) 170-280 mm, lateral resolution 140-220 um, vertical (Z) resolution 20-50 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
+ },
+ {
+  "id": "vision-components-vc-nano-3d-z-xlarge-12-xx-8-44",
+  "brand": "vision-components",
+  "family": "VC nano 3D-Z xlarge",
+  "model": "VC nano 3D-Z xlarge 8/44 (group 12/xx)",
+  "category": "3d-profiler",
+  "status": "current",
+  "line_rate_khz": 2,
+  "interface": [
+   "Gigabit Ethernet"
+  ],
+  "clearance_mm": 280,
+  "range_mm": 370,
+  "fov_near_mm": [
+   280
+  ],
+  "fov_far_mm": [
+   460
+  ],
+  "res_x_um": [
+   220,
+   360
+  ],
+  "res_z_um": [
+   30,
+   70
+  ],
+  "source_url": "https://www.vision-components.com/en/products/3d-camera-systems/laser-profiler/laser-profiler-technical-data/",
+  "checked": "2026-12-21",
+  "verify": false,
+  "notes": "Laser profiler head \"xlarge\", lens 8/44 (group 12/xx). Lens-level data from the official technical-data table: working distance 280-650 mm, measuring range (FOV width) 280-460 mm, lateral resolution 220-360 um, vertical (Z) resolution 30-70 um. Scan rate up to 2 kHz (flyer; full-range vs. reduced-window rate not stated). Blue laser 450 nm, class 2, 130 mW, IP67 housing, Xilinx Zynq (dual-core ARM + FPGA), onboard profile evaluation, 1 Gbit Ethernet, encoder input, 6 inputs / 4 outputs, 24 V. Note: the website labels the 10-90 um column \"Resolution X\" while the flyer labels the same range \"Resolution Y\" (and vice versa); this row follows the flyer (lateral X = larger value, vertical Z = smaller value)."
  },
  {
   "id": "vision-components-vc-nano-3d-z-xlarge-8-xx-12-24",

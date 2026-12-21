@@ -200,7 +200,7 @@
   "name": "SVS-Vistek",
   "country": "Germany",
   "website": "https://www.svs-vistek.com",
-  "colour_hex": "#E30613"
+  "colour_hex": "#A6192E"
  },
  {
   "id": "chromasens",
@@ -215,27 +215,6 @@
   "country": "Germany",
   "website": "https://www.sensopart.com",
   "colour_hex": "#EC0028"
- },
- {
-  "id": "teledyne-e2v",
-  "name": "Teledyne e2v",
-  "country": "UK",
-  "website": "https://imaging.teledyne-e2v.com",
-  "colour_hex": "#0B5FA5"
- },
- {
-  "id": "mikrotron",
-  "name": "Mikrotron",
-  "country": "Germany",
-  "website": "https://www.mikrotron.de",
-  "colour_hex": "#00A651"
- },
- {
-  "id": "photonfocus",
-  "name": "Photonfocus",
-  "country": "Switzerland",
-  "website": "https://www.photonfocus.com",
-  "colour_hex": "#E30613"
  },
  {
   "id": "emergent-vision",
@@ -263,7 +242,7 @@
   "name": "Opto Engineering",
   "country": "Italy",
   "website": "https://www.opto-e.com",
-  "colour_hex": "#E2001A"
+  "colour_hex": "#7A1F3D"
  },
  {
   "id": "vision-components",
@@ -277,7 +256,7 @@
   "name": "Pepperl+Fuchs",
   "country": "Germany",
   "website": "https://www.pepperl-fuchs.com",
-  "colour_hex": "#FFD100"
+  "colour_hex": "#4A6FA5"
  },
  {
   "id": "panasonic",

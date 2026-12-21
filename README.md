@@ -1,11 +1,13 @@
-# Industrial Camera Selection Portal
+# Industrial Camera Catalogue
 
 A static, read-only website for finding and sizing industrial cameras (2D area scan,
 line scan, smart cameras, 3D sensors, code readers) across many brands.
 Plain HTML/CSS/JS, no backend. Only the owner edits data, on their PC, then publishes.
 
-**Status:** all 6 build steps done (built locally; not yet published).
-6. Data: 1,790 current cameras from 28 brands (data/*.csv), researched from manufacturer pages and
+**Live site:** https://mansaf2022.github.io/Industrial-Camera-Catalogue/
+
+**Status:** all 6 build steps done and published on GitHub Pages (deployed on every push to `main`).
+6. Data: 2,449 current cameras from 41 brands (data/*.csv), researched from manufacturer pages and
    datasheets. Rows with an inferred or second-hand value have verify=true with the reason in notes.
    `pixel_um` is optional for smart cameras and code readers (many don't publish it); the calculator
    then skips only the lens estimate. Brand colours are shown in a contrast-adjusted version per theme
@@ -18,20 +20,16 @@ Step 5:
    Link-preview image: `public/og-image.png`, rendered from `scripts/og-image.html` with
    `powershell -File scripts/og-image.ps1`.
 
-### Publishing to GitHub Pages
-1. Create a public GitHub repo and push this folder to its `main` branch.
-2. Repo Settings > Pages > Source: **GitHub Actions**.
-3. In `settings.json` set `site.url` (e.g. `https://<user>.github.io/<repo>`) and
-   `site.issues_url` (e.g. `https://github.com/<user>/<repo>/issues/new`), then run the build.
-4. Every push to `main` runs `.github/workflows/deploy.yml`: build + validate + tests, then deploy.
+### Publishing to GitHub Pages (set up)
+Repo: https://github.com/mansaf2022/Industrial-Camera-Catalogue (Pages source: **GitHub Actions**;
+`site.url` and `site.issues_url` are set in `settings.json`).
+To publish a data change: edit `data/*.csv`, run `npm run build` and `npm test`, then commit and push to `main`.
+Every push to `main` runs `.github/workflows/deploy.yml`: build + validate + tests, then deploy.
    Any data error or failing test stops the deploy, so the live site keeps the last good version.
 
 Step 4:
 4. Compare tray (up to 4, localStorage, shareable `#/compare?ids=…`), one-page print view,
    About page (`about.html`), CSV download of all data and of the current Finder results.
-
-Before publishing, set `site.url` and `site.issues_url` in `settings.json` so the About page
-shows the "Report an error" link.
 
 Earlier steps:
 1. Data format, build and validation, 10 sample cameras.
@@ -109,16 +107,19 @@ line needs `res_h_px`, `pixel_um`, `line_rate_khz`; 3D needs `clearance_mm`, `ra
 ### What the build checks
 - **Fails on:** schema errors, unknown columns, duplicate ids, missing `source_url`, brand not in
   `brands.csv`, row in the wrong brand file, id not starting with the brand.
-- **Warns on:** `pixel_um` outside 1–25, far FOV smaller than near, implausible fps or line rate,
+- **Warns on:** `pixel_um` outside 1–30, far FOV smaller than near, implausible fps or line rate,
   area camera with no fps, `checked` older than 18 months or in the future.
 - Prints a coverage table: rows per brand and category, % marked verify, oldest checked date.
 
 ## Run locally
 ```
 node scripts/build.mjs
-python -m http.server 8000 --directory public
+python -m http.server 8765 --bind 127.0.0.1 --directory public
 ```
 
 ## Notes
-- Brand colours in `brands.csv` are **provisional** until each is checked against the brand's site (step 6).
+- Brand colours in `brands.csv` are **provisional** until each is checked against the brand's site.
+  Each brand has its own colour so chips and table borders can be told apart.
+- Pending brands (no data yet): Teledyne e2v, Mikrotron, Photonfocus. Their `brands.csv` rows are kept
+  locally in `notes/pending-brands.csv`; add the row back together with the brand's CSV.
 - No logos are used, only brand names and colours. Data is collected by hand, not scraped.
