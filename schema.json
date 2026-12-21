@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "camera.schema.json",
+  "title": "Camera record",
+  "description": "One row of data/<brand>.csv after type conversion. Lists use '|' in CSV. Only the subset of JSON Schema implemented in scripts/validate.mjs is used (type, enum, const, pattern, format date/uri, minimum, exclusiveMinimum, maximum, minItems, maxItems, items, required, properties, additionalProperties, allOf, if/then).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "brand", "family", "model", "category", "status", "source_url", "checked", "verify"],
+  "properties": {
+    "id":            { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Stable slug, starts with the brand id, e.g. basler-a2a1920-160umbas" },
+    "brand":         { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Brand id from data/brands.csv" },
+    "family":        { "type": "string", "minLength": 1 },
+    "model":         { "type": "string", "minLength": 1 },
+    "category":      { "enum": ["area", "line", "smart", "3d-profiler", "3d-area", "code-reader"] },
+    "status":        { "enum": ["current", "legacy"] },
+
+    "res_h_px":      { "type": "integer", "minimum": 1 },
+    "res_v_px":      { "type": "integer", "minimum": 1 },
+    "pixel_um":      { "type": "number", "exclusiveMinimum": 0 },
+    "sensor_model":  { "type": "string" },
+    "sensor_format": { "type": "string" },
+    "shutter":       { "enum": ["global", "rolling"] },
+    "fps_max":       { "type": "number", "exclusiveMinimum": 0, "description": "Max full-resolution frame rate (mono if both exist)" },
+    "line_rate_khz": { "type": "number", "exclusiveMinimum": 0, "description": "Line scan: max line rate. 3D profiler: full-range scan rate" },
+    "interface":     { "type": "array", "items": { "type": "string" } },
+    "lens_mount":    { "type": "string" },
+    "mono_color":    { "type": "array", "items": { "enum": ["mono", "color"] }, "minItems": 1 },
+    "variants":      { "type": "array", "items": { "type": "string" }, "description": "Merged twins, e.g. colour part number" },
+
+    "clearance_mm":  { "type": "number", "minimum": 0, "description": "Sensor face to top of measurement range (3D area: near working distance)" },
+    "range_mm":      { "type": "number", "exclusiveMinimum": 0, "description": "Measurement range depth" },
+    "fov_near_mm":   { "type": "array", "items": { "type": "number", "exclusiveMinimum": 0 }, "minItems": 1, "maxItems": 2, "description": "Profiler: [width]. 3D area: [width, length]" },
+    "fov_far_mm":    { "type": "array", "items": { "type": "number", "exclusiveMinimum": 0 }, "minItems": 1, "maxItems": 2 },
+    "res_x_um":      { "type": "array", "items": { "type": "number", "exclusiveMinimum": 0 }, "minItems": 1, "maxItems": 2, "description": "[near, far] or [constant]" },
+    "res_z_um":      { "type": "array", "items": { "type": "number", "exclusiveMinimum": 0 }, "minItems": 1, "maxItems": 2, "description": "[near, far] or [constant]" },
+    "z_repeat_um":   { "type": "number", "exclusiveMinimum": 0, "description": "Z repeatability / point precision as published" },
+
+    "symbologies":   { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "min_module_mm": { "type": "number", "exclusiveMinimum": 0 },
+    "dof_mm":        { "type": "number", "exclusiveMinimum": 0 },
+
+    "source_url":    { "type": "string", "format": "uri" },
+    "checked":       { "type": "string", "format": "date" },
+    "verify":        { "type": "boolean" },
+    "notes":         { "type": "string" }
+  },
+  "allOf": [
+    { "if": { "required": ["category"], "properties": { "category": { "const": "area" } } },
+      "then": { "required": ["res_h_px", "res_v_px", "pixel_um"] } },
+    { "if": { "required": ["category"], "properties": { "category": { "enum": ["smart", "code-reader"] } } },
+      "then": { "required": ["res_h_px", "res_v_px"] } },
+    { "if": { "required": ["category"], "properties": { "category": { "const": "line" } } },
+      "then": { "required": ["res_h_px", "pixel_um", "line_rate_khz"] } },
+    { "if": { "required": ["category"], "properties": { "category": { "enum": ["3d-profiler", "3d-area"] } } },
+      "then": { "required": ["clearance_mm", "range_mm", "fov_near_mm", "fov_far_mm"] } },
+    { "if": { "required": ["category"], "properties": { "category": { "const": "code-reader" } } },
+      "then": { "required": ["symbologies"] } }
+  ]
+}

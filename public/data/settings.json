@@ -1,0 +1,71 @@
+{
+ "_comment": "Calculation thresholds. Edit here, then run node scripts/build.mjs (copied to public/data/settings.json).",
+ "site": {
+  "name": "Industrial Camera Catalogue",
+  "url": "https://mansaf2022.github.io/Industrial-Camera-Catalogue",
+  "issues_url": "https://github.com/mansaf2022/Industrial-Camera-Catalogue/issues/new",
+  "_comment": "Fill url and issues_url (https://github.com/<user>/<repo>/issues) when the site is published (step 5)."
+ },
+ "px_per_feature": 3,
+ "ppm": {
+  "2d": {
+   "min": 2,
+   "good": 3,
+   "_comment": "pixels per module for Data Matrix / QR"
+  },
+  "1d": {
+   "min": 1.5,
+   "good": 2,
+   "_comment": "pixels per narrow bar"
+  }
+ },
+ "reads_per_pass_min": 3,
+ "blur_px_max": 1,
+ "lens_focal_lengths_mm": [
+  4,
+  6,
+  8,
+  12,
+  16,
+  25,
+  35,
+  50,
+  75,
+  100
+ ],
+ "defaults": {
+  "2d": {
+   "fov_w": 200,
+   "fov_h": 150,
+   "feature": 0.5,
+   "wd": 500,
+   "speed": 0,
+   "exposure_us": 0
+  },
+  "code": {
+   "fov_w": 100,
+   "fov_h": 80,
+   "code_type": "2d",
+   "module": 0.25,
+   "code_len": 15,
+   "wd": 300,
+   "speed": 500,
+   "exposure_us": 0
+  },
+  "line": {
+   "fov_w": 300,
+   "feature": 0.5,
+   "wd": 600,
+   "speed": 1000
+  },
+  "3d": {
+   "fov_w": 30,
+   "fov_h": 30,
+   "feature": 0.1,
+   "height": 5,
+   "z_step": 20,
+   "wd": 0,
+   "speed": 20
+  }
+ }
+}

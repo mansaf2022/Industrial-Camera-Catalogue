@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- Link-preview image source. Render to public/og-image.png (1200 x 630) with:
+     powershell -File scripts/og-image.ps1
+     No brand logos: only the site name and generic camera artwork. -->
+<html lang="en"><head><meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; background: #F7F7F5; color: #1D1F23; position: relative; }
+  .band { position: absolute; inset: 0 0 auto 0; height: 14px; background: linear-gradient(90deg, #4A6FA5 0 40%, #7FA0D6 40% 60%, #4A6FA5 60%); }
+  .wrap { position: absolute; left: 76px; top: 70px; width: 700px; }
+  .logo { display: block; width: 640px; height: 148px; margin: 10px 0 34px -6px; position: static; }
+  p { font-size: 27px; line-height: 1.35; color: #4A4F59; margin: 0 0 30px; width: 620px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+  .chips span { font-size: 19px; padding: 7px 15px; border-radius: 999px; background: #fff; border: 2px solid #DDDDD8; }
+  svg { position: absolute; right: 70px; top: 150px; }
+</style></head>
+<body>
+  <div class="band"></div>
+  <div class="wrap">
+    <img class="logo" src="../public/img/logo.svg" alt="Industrial Camera Catalogue">
+    <p>Compare machine vision cameras across brands and size one for your job. Every spec links to its source.</p>
+    <div class="chips"><span>2D area</span><span>Line scan</span><span>Smart cameras</span><span>3D</span><span>Code readers</span></div>
+  </div>
+  <svg width="400" height="420" viewBox="0 0 400 420" aria-hidden="true">
+    <polygon points="185,118 215,118 370,380 30,380" fill="#4A6FA5" opacity=".12"/>
+    <rect x="130" y="20" width="140" height="84" rx="14" fill="#fff" stroke="#4A6FA5" stroke-width="6"/>
+    <rect x="170" y="104" width="60" height="22" rx="4" fill="#4A6FA5"/>
+    <line x1="30" y1="380" x2="370" y2="380" stroke="#1D1F23" stroke-width="7" stroke-linecap="round"/>
+    <rect x="140" y="320" width="120" height="60" rx="6" fill="#DDF0E2" stroke="#1A6E33" stroke-width="4"/>
+    <g stroke="#4A6FA5" stroke-width="2" opacity=".5">
+      <line x1="160" y1="320" x2="160" y2="380"/><line x1="180" y1="320" x2="180" y2="380"/><line x1="200" y1="320" x2="200" y2="380"/>
+      <line x1="220" y1="320" x2="220" y2="380"/><line x1="240" y1="320" x2="240" y2="380"/><line x1="140" y1="340" x2="260" y2="340"/><line x1="140" y1="360" x2="260" y2="360"/>
+    </g>
+  </svg>
+</body></html>

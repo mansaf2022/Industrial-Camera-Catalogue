@@ -1,0 +1,45 @@
+id,name,country,website,colour_hex
+cognex,Cognex,USA,https://www.cognex.com,#FFC20E
+basler,Basler,Germany,https://www.baslerweb.com,#00A1E0
+lmi,LMI Technologies,Canada,https://lmi3d.com,#0079C1
+zivid,Zivid,Norway,https://www.zivid.com,#FF5A1F
+mech-mind,Mech-Mind Robotics,China,https://www.mech-mind.com,#1C5BAA
+keyence,Keyence,Japan,https://www.keyence.com,#D6001C
+sick,SICK,Germany,https://www.sick.com,#007CC1
+datalogic,Datalogic,Italy,https://www.datalogic.com,#0A64AD
+omron,Omron,Japan,https://automation.omron.com,#005EB8
+zebra,Zebra Technologies,USA,https://www.zebra.com,#000000
+photoneo,Photoneo,Slovakia,https://www.photoneo.com,#ED1C24
+micro-epsilon,Micro-Epsilon,Germany,https://www.micro-epsilon.com,#18273E
+wenglor,wenglor,Germany,https://www.wenglor.com,#E30613
+automation-technology,Automation Technology,Germany,https://www.automationtechnology.de,#E52032
+hikrobot,Hikrobot,China,https://www.hikrobotics.com,#E60012
+leuze,Leuze,Germany,https://www.leuze.com,#E2001A
+siemens,Siemens,Germany,https://www.siemens.com,#009999
+banner,Banner Engineering,USA,https://www.bannerengineering.com,#F2B700
+ifm,ifm,Germany,https://www.ifm.com,#F18700
+balluff,Balluff,Germany,https://www.balluff.com,#0067B1
+teledyne-dalsa,Teledyne DALSA,Canada,https://www.teledynedalsa.com,#00539B
+teledyne-flir,Teledyne FLIR IIS,USA,https://www.teledynevisionsolutions.com,#F7941D
+ids,IDS Imaging,Germany,https://en.ids-imaging.com,#76B82A
+baumer,Baumer,Switzerland,https://www.baumer.com,#1F4E8C
+allied-vision,Allied Vision,Germany,https://www.alliedvision.com,#E5002D
+jai,JAI,Denmark,https://www.jai.com,#003B79
+lucid,LUCID Vision Labs,Canada,https://thinklucid.com,#F15A22
+daheng,Daheng Imaging,China,https://www.daheng-imaging.com,#0068B7
+svs-vistek,SVS-Vistek,Germany,https://www.svs-vistek.com,#E30613
+chromasens,Chromasens,Germany,https://www.chromasens.de,#00A0B0
+sensopart,SensoPart,Germany,https://www.sensopart.com,#EC0028
+teledyne-e2v,Teledyne e2v,UK,https://imaging.teledyne-e2v.com,#0B5FA5
+mikrotron,Mikrotron,Germany,https://www.mikrotron.de,#00A651
+photonfocus,Photonfocus,Switzerland,https://www.photonfocus.com,#E30613
+emergent-vision,Emergent Vision Technologies,Canada,https://emergentvisiontec.com,#F47920
+ximea,XIMEA,Germany,https://www.ximea.com,#0071BC
+the-imaging-source,The Imaging Source,Germany,https://www.theimagingsource.com,#FDB913
+opto-engineering,Opto Engineering,Italy,https://www.opto-e.com,#E2001A
+vision-components,Vision Components,Germany,https://www.vision-components.com,#0072BC
+pepperl-fuchs,Pepperl+Fuchs,Germany,https://www.pepperl-fuchs.com,#FFD100
+panasonic,Panasonic,Japan,https://industry.panasonic.com,#0041C0
+fanuc,FANUC,Japan,https://www.fanuc.eu,#FFD100
+orbbec,Orbbec,China,https://www.orbbec.com,#00B2A9
+realsense,RealSense (Intel RealSense),USA,https://www.intelrealsense.com,#0071C5

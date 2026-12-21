@@ -1,0 +1,310 @@
+[
+ {
+  "id": "cognex",
+  "name": "Cognex",
+  "country": "USA",
+  "website": "https://www.cognex.com",
+  "colour_hex": "#FFC20E"
+ },
+ {
+  "id": "basler",
+  "name": "Basler",
+  "country": "Germany",
+  "website": "https://www.baslerweb.com",
+  "colour_hex": "#00A1E0"
+ },
+ {
+  "id": "lmi",
+  "name": "LMI Technologies",
+  "country": "Canada",
+  "website": "https://lmi3d.com",
+  "colour_hex": "#0079C1"
+ },
+ {
+  "id": "zivid",
+  "name": "Zivid",
+  "country": "Norway",
+  "website": "https://www.zivid.com",
+  "colour_hex": "#FF5A1F"
+ },
+ {
+  "id": "mech-mind",
+  "name": "Mech-Mind Robotics",
+  "country": "China",
+  "website": "https://www.mech-mind.com",
+  "colour_hex": "#1C5BAA"
+ },
+ {
+  "id": "keyence",
+  "name": "Keyence",
+  "country": "Japan",
+  "website": "https://www.keyence.com",
+  "colour_hex": "#D6001C"
+ },
+ {
+  "id": "sick",
+  "name": "SICK",
+  "country": "Germany",
+  "website": "https://www.sick.com",
+  "colour_hex": "#007CC1"
+ },
+ {
+  "id": "datalogic",
+  "name": "Datalogic",
+  "country": "Italy",
+  "website": "https://www.datalogic.com",
+  "colour_hex": "#0A64AD"
+ },
+ {
+  "id": "omron",
+  "name": "Omron",
+  "country": "Japan",
+  "website": "https://automation.omron.com",
+  "colour_hex": "#005EB8"
+ },
+ {
+  "id": "zebra",
+  "name": "Zebra Technologies",
+  "country": "USA",
+  "website": "https://www.zebra.com",
+  "colour_hex": "#000000"
+ },
+ {
+  "id": "photoneo",
+  "name": "Photoneo",
+  "country": "Slovakia",
+  "website": "https://www.photoneo.com",
+  "colour_hex": "#ED1C24"
+ },
+ {
+  "id": "micro-epsilon",
+  "name": "Micro-Epsilon",
+  "country": "Germany",
+  "website": "https://www.micro-epsilon.com",
+  "colour_hex": "#18273E"
+ },
+ {
+  "id": "wenglor",
+  "name": "wenglor",
+  "country": "Germany",
+  "website": "https://www.wenglor.com",
+  "colour_hex": "#E30613"
+ },
+ {
+  "id": "automation-technology",
+  "name": "Automation Technology",
+  "country": "Germany",
+  "website": "https://www.automationtechnology.de",
+  "colour_hex": "#E52032"
+ },
+ {
+  "id": "hikrobot",
+  "name": "Hikrobot",
+  "country": "China",
+  "website": "https://www.hikrobotics.com",
+  "colour_hex": "#E60012"
+ },
+ {
+  "id": "leuze",
+  "name": "Leuze",
+  "country": "Germany",
+  "website": "https://www.leuze.com",
+  "colour_hex": "#E2001A"
+ },
+ {
+  "id": "siemens",
+  "name": "Siemens",
+  "country": "Germany",
+  "website": "https://www.siemens.com",
+  "colour_hex": "#009999"
+ },
+ {
+  "id": "banner",
+  "name": "Banner Engineering",
+  "country": "USA",
+  "website": "https://www.bannerengineering.com",
+  "colour_hex": "#F2B700"
+ },
+ {
+  "id": "ifm",
+  "name": "ifm",
+  "country": "Germany",
+  "website": "https://www.ifm.com",
+  "colour_hex": "#F18700"
+ },
+ {
+  "id": "balluff",
+  "name": "Balluff",
+  "country": "Germany",
+  "website": "https://www.balluff.com",
+  "colour_hex": "#0067B1"
+ },
+ {
+  "id": "teledyne-dalsa",
+  "name": "Teledyne DALSA",
+  "country": "Canada",
+  "website": "https://www.teledynedalsa.com",
+  "colour_hex": "#00539B"
+ },
+ {
+  "id": "teledyne-flir",
+  "name": "Teledyne FLIR IIS",
+  "country": "USA",
+  "website": "https://www.teledynevisionsolutions.com",
+  "colour_hex": "#F7941D"
+ },
+ {
+  "id": "ids",
+  "name": "IDS Imaging",
+  "country": "Germany",
+  "website": "https://en.ids-imaging.com",
+  "colour_hex": "#76B82A"
+ },
+ {
+  "id": "baumer",
+  "name": "Baumer",
+  "country": "Switzerland",
+  "website": "https://www.baumer.com",
+  "colour_hex": "#1F4E8C"
+ },
+ {
+  "id": "allied-vision",
+  "name": "Allied Vision",
+  "country": "Germany",
+  "website": "https://www.alliedvision.com",
+  "colour_hex": "#E5002D"
+ },
+ {
+  "id": "jai",
+  "name": "JAI",
+  "country": "Denmark",
+  "website": "https://www.jai.com",
+  "colour_hex": "#003B79"
+ },
+ {
+  "id": "lucid",
+  "name": "LUCID Vision Labs",
+  "country": "Canada",
+  "website": "https://thinklucid.com",
+  "colour_hex": "#F15A22"
+ },
+ {
+  "id": "daheng",
+  "name": "Daheng Imaging",
+  "country": "China",
+  "website": "https://www.daheng-imaging.com",
+  "colour_hex": "#0068B7"
+ },
+ {
+  "id": "svs-vistek",
+  "name": "SVS-Vistek",
+  "country": "Germany",
+  "website": "https://www.svs-vistek.com",
+  "colour_hex": "#E30613"
+ },
+ {
+  "id": "chromasens",
+  "name": "Chromasens",
+  "country": "Germany",
+  "website": "https://www.chromasens.de",
+  "colour_hex": "#00A0B0"
+ },
+ {
+  "id": "sensopart",
+  "name": "SensoPart",
+  "country": "Germany",
+  "website": "https://www.sensopart.com",
+  "colour_hex": "#EC0028"
+ },
+ {
+  "id": "teledyne-e2v",
+  "name": "Teledyne e2v",
+  "country": "UK",
+  "website": "https://imaging.teledyne-e2v.com",
+  "colour_hex": "#0B5FA5"
+ },
+ {
+  "id": "mikrotron",
+  "name": "Mikrotron",
+  "country": "Germany",
+  "website": "https://www.mikrotron.de",
+  "colour_hex": "#00A651"
+ },
+ {
+  "id": "photonfocus",
+  "name": "Photonfocus",
+  "country": "Switzerland",
+  "website": "https://www.photonfocus.com",
+  "colour_hex": "#E30613"
+ },
+ {
+  "id": "emergent-vision",
+  "name": "Emergent Vision Technologies",
+  "country": "Canada",
+  "website": "https://emergentvisiontec.com",
+  "colour_hex": "#F47920"
+ },
+ {
+  "id": "ximea",
+  "name": "XIMEA",
+  "country": "Germany",
+  "website": "https://www.ximea.com",
+  "colour_hex": "#0071BC"
+ },
+ {
+  "id": "the-imaging-source",
+  "name": "The Imaging Source",
+  "country": "Germany",
+  "website": "https://www.theimagingsource.com",
+  "colour_hex": "#FDB913"
+ },
+ {
+  "id": "opto-engineering",
+  "name": "Opto Engineering",
+  "country": "Italy",
+  "website": "https://www.opto-e.com",
+  "colour_hex": "#E2001A"
+ },
+ {
+  "id": "vision-components",
+  "name": "Vision Components",
+  "country": "Germany",
+  "website": "https://www.vision-components.com",
+  "colour_hex": "#0072BC"
+ },
+ {
+  "id": "pepperl-fuchs",
+  "name": "Pepperl+Fuchs",
+  "country": "Germany",
+  "website": "https://www.pepperl-fuchs.com",
+  "colour_hex": "#FFD100"
+ },
+ {
+  "id": "panasonic",
+  "name": "Panasonic",
+  "country": "Japan",
+  "website": "https://industry.panasonic.com",
+  "colour_hex": "#0041C0"
+ },
+ {
+  "id": "fanuc",
+  "name": "FANUC",
+  "country": "Japan",
+  "website": "https://www.fanuc.eu",
+  "colour_hex": "#FFD100"
+ },
+ {
+  "id": "orbbec",
+  "name": "Orbbec",
+  "country": "China",
+  "website": "https://www.orbbec.com",
+  "colour_hex": "#00B2A9"
+ },
+ {
+  "id": "realsense",
+  "name": "RealSense (Intel RealSense)",
+  "country": "USA",
+  "website": "https://www.intelrealsense.com",
+  "colour_hex": "#0071C5"
+ }
+]

@@ -1,0 +1,10 @@
+node_modules/
+notes/
+backup/
+*.bak
+*.tmp
+.env
+*.key
+secrets*
+.DS_Store
+Thumbs.db
