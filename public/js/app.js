@@ -10,13 +10,12 @@ import { renderWizard } from "./ui/wizard.js";
 import { renderCamera, appsFor } from "./ui/detail.js";
 import { normalise, fromQuery, toQuery, saveReq, loadReq } from "./ui/reqform.js";
 import { getPinned, togglePin, replacePinned, clearPinned, syncPins, renderTray, renderCompare, MAX } from "./ui/compare.js";
-import { toCSV } from "./util.js";
 
 const $ = (s) => document.querySelector(s);
 const state = { cat: "all", sort: null, f: emptyFilters(), open: new Set() };
 let cameras = [], brands = [], brandMap = new Map(), camMap = new Map(), S = null;
 let lastList = "#/finder";
-let currentView = "finder", lastRows = [], columns = [];
+let currentView = "finder";
 const brandOf = (c) => brandMap.get(c.brand) || { name: c.brand, colour_hex: "#888888" };
 const SITE = "Industrial Camera Catalogue";
 
@@ -38,7 +37,6 @@ async function main() {
   camMap = new Map(cams.map((c) => [c.id, c]));
   $("#updated").textContent = new Date(meta.built).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
   $("#total").textContent = `${meta.count} cameras · ${meta.brands} brands`;
-  columns = meta.columns || [];
   // Drop pinned ids that no longer exist in the data.
   replacePinned(getPinned().filter((id) => camMap.has(id)));
   document.addEventListener("click", onGlobalClick);
@@ -48,7 +46,6 @@ async function main() {
     else drawTray();
   });
   addEventListener("storage", (e) => { if (e.key === "compare") dispatchEvent(new CustomEvent("compare-change")); });
-  $("#csv-filtered").addEventListener("click", downloadFiltered);
   addEventListener("beforeprint", beforePrint);
   addEventListener("afterprint", afterPrint);
   $("#filters-toggle").addEventListener("click", () => toggleDrawer());
@@ -120,16 +117,6 @@ function toast(msg) {
   t.textContent = msg; t.hidden = false;
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => (t.hidden = true), 3500);
-}
-
-// ---------- CSV of the current Finder results ----------
-function downloadFiltered() {
-  const csv = "\uFEFF" + toCSV(lastRows, columns);
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
-  a.download = `cameras-${state.cat}-${new Date().toISOString().slice(0, 10)}.csv`;
-  document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
 // ---------- print ----------
@@ -249,7 +236,6 @@ function renderAll(withSidebar) {
   const inCat = state.cat === "all" ? cameras : cameras.filter((c) => c.category === state.cat);
   if (withSidebar) renderFilters($("#filters-body"), { cams: inCat, cat: state.cat, f: state.f, brands, onChange: (full) => renderAll(full) });
   const rows = sortRows(applyFilters(inCat, state.f, state.cat, brandOf), state.sort, state.cat, brandOf);
-  lastRows = rows;
   renderResults(rows, inCat.length);
   syncPins($("#results-table"));
   writeFinderHash();

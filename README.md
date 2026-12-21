@@ -29,7 +29,7 @@ Every push to `main` runs `.github/workflows/deploy.yml`: build + validate + tes
 
 Step 4:
 4. Compare tray (up to 4, localStorage, shareable `#/compare?ids=…`), one-page print view,
-   About page (`about.html`), CSV download of all data and of the current Finder results.
+   About page (`about.html`). (The public CSV download was removed; the source CSVs stay in `data/`.)
 
 Earlier steps:
 1. Data format, build and validation, 10 sample cameras.
@@ -78,7 +78,7 @@ Sliders and checkboxes are not stored in the link.
 | `data/` | **Source of truth.** `brands.csv` + one `<brand>.csv` per brand. Files starting with `_` are ignored (`_template.csv`). |
 | `schema.json` | Field definitions and rules for one camera row. |
 | `scripts/validate.mjs` | Checks the CSVs. `node scripts/validate.mjs` |
-| `scripts/build.mjs` | Validates, then writes `public/data/*.json` and `public/data/cameras.csv`. `node scripts/build.mjs` |
+| `scripts/build.mjs` | Validates, then writes `public/data/*.json` and the static pages. `node scripts/build.mjs` |
 | `public/` | The only folder that gets published. `public/data/` is generated: don't hand-edit it. |
 
 ## Adding or fixing a camera
@@ -116,6 +116,10 @@ line needs `res_h_px`, `pixel_um`, `line_rate_khz`; 3D needs `clearance_mm`, `ra
 node scripts/build.mjs
 python -m http.server 8765 --bind 127.0.0.1 --directory public
 ```
+
+## Licence
+Data, website and code: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see `LICENSE`).
+Non-commercial use with credit is allowed; commercial use needs written permission.
 
 ## Notes
 - Brand colours in `brands.csv` are **provisional** until each is checked against the brand's site.

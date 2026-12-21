@@ -1,10 +1,10 @@
-// CSV (data/) -> validated JSON + CSV download in public/data/.
+// CSV (data/) -> validated JSON in public/data/.
 // Run:  node scripts/build.mjs
 // Fails (exit 1, writes nothing) on schema errors, duplicate ids or missing source_url.
 // Per-camera static pages and sitemap.xml are added in build step 5.
-import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, readFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
-import { ROOT, COLUMNS, loadData, coverage, report, toCSV } from "./validate.mjs";
+import { ROOT, COLUMNS, loadData, coverage, report } from "./validate.mjs";
 import { writePages } from "./pages.mjs";
 
 const data = loadData();
@@ -33,7 +33,7 @@ const json = (v) => JSON.stringify(v, null, 1) + "\n";
 writeFileSync(join(out, "cameras.json"), json(cameras));
 writeFileSync(join(out, "brands.json"), json(data.brands));
 writeFileSync(join(out, "meta.json"), json(meta));
-writeFileSync(join(out, "cameras.csv"), "\uFEFF" + toCSV(cameras, COLUMNS));
+rmSync(join(out, "cameras.csv"), { force: true }); // CSV download removed from the site
 
 // Calculation thresholds for the browser.
 const settings = JSON.parse(readFileSync(join(ROOT, "settings.json"), "utf8"));

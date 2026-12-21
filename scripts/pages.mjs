@@ -88,9 +88,9 @@ function footer(meta, up) {
   return `<footer class="foot">
   <span>Data last updated: <strong>${fmtDate(meta.built)}</strong> · ${meta.count} cameras · ${meta.brands} brands</span>
   <a href="${up}cameras.html">All cameras</a>
-  <a href="${up}data/cameras.csv" download>Download all data (CSV)</a>
   <a href="${up}about.html">About, method &amp; reporting errors</a>
   <span class="muted">Independent reference, not affiliated with any manufacturer. Specs may contain errors. Always confirm with the datasheet.</span>
+  <span class="muted">© 2026 Industrial Camera Catalogue · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC 4.0</a></span>
 </footer>`;
 }
 
