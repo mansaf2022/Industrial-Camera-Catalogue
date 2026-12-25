@@ -70,8 +70,9 @@ ${THEME_BOOT}
     <p class="tagline">Compare machine vision cameras across brands. Every spec links to its source.</p>
   </a>
   <nav class="nav" aria-label="Main">
-    <a href="${up}index.html#/finder">Finder</a>
-    <a href="${up}index.html#/wizard">Wizard</a>
+    <a href="${up}index.html#/find">Find a camera</a>
+    <a href="${up}index.html#/finder">Catalogue</a>
+    <a href="${up}index.html#/wizard">Calculator</a>
     <a href="${up}index.html#/compare">Compare</a>
     <a href="${up}about.html" data-view="about">About</a>
   </nav>
@@ -115,7 +116,7 @@ function cameraPage(c, b, ctx) {
   let host = c.source_url; try { host = new URL(c.source_url).hostname; } catch {}
   const body = `
 <main id="main" class="page static-cam" tabindex="-1">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html#/finder">Finder</a> › <a href="../index.html#/finder?cat=${c.category}">${esc(catLabel(c.category))}</a> › <a href="../index.html#/finder?cat=${c.category}&amp;b=${b.id}">${esc(b.name)}</a></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html#/finder">Catalogue</a> › <a href="../index.html#/finder?cat=${c.category}">${esc(catLabel(c.category))}</a> › <a href="../index.html#/finder?cat=${c.category}&amp;b=${b.id}">${esc(b.name)}</a></nav>
   <header class="cam-head" style="${brandStyle(b)}">
     <div>
       <span class="brand-pill">${esc(b.name)}</span>
@@ -135,7 +136,7 @@ function cameraPage(c, b, ctx) {
     </section>
     <section class="card"><h2 class="h3">Will it do the job?</h2>
       <p>Open the <a href="../index.html#/camera/${encodeURIComponent(c.id)}">calculator for the ${esc(c.model)}</a> to check it against your field of view, smallest feature, working distance and speed, with a live diagram and the formulas used.</p>
-      <p>Or describe your application in the <a href="../index.html#/wizard">requirements wizard</a> to rank every camera of this type.</p>
+      <p>Not sure it suits your job? <a href="../index.html#/find">Answer a few questions</a> to get a shortlist with reasons.</p>
       ${related.length ? `<h2 class="h3" style="margin-top:16px">Related cameras</h2><ul class="related">${related.map((r) => {
         const rb = brandMap.get(r.brand);
         return `<li style="${brandStyle(rb)}"><a href="${r.id}.html"><span class="brand-tag"><i></i>${esc(rb.name)}</span> <strong>${esc(r.model)}</strong></a><span class="muted small">${esc(keySpec(r))}</span></li>`;
@@ -162,7 +163,7 @@ function listPage(ctx) {
       </ul>`).join("")}</section>`;
   }).join("");
   const body = `<main id="main" class="page about" tabindex="-1">
-  <div class="page-head"><h1>All cameras</h1><p class="muted">${meta.count} cameras from ${meta.brands} brands. Use the <a href="index.html#/finder">Finder</a> to filter and sort, or the <a href="index.html#/wizard">wizard</a> to size one for your job.</p></div>
+  <div class="page-head"><h1>All cameras</h1><p class="muted">${meta.count} cameras from ${meta.brands} brands. Use the <a href="index.html#/finder">catalogue</a> to filter and sort, or <a href="index.html#/find">answer a few questions</a> to get a shortlist for your job.</p></div>
   ${sections}
 </main>
 ${footer(meta, "")}`;
@@ -210,7 +211,7 @@ export function writePages({ root, cameras, brands, meta, settings }) {
     body: `<main id="main" class="page about" tabindex="-1"><section class="card">
   <h1>Page not found</h1>
   <p>That address doesn't match a page. The camera may have been renamed or removed.</p>
-  <p><a class="btn primary" href="index.html#/finder">Open the Finder</a> <a class="btn" href="cameras.html">All cameras</a></p>
+  <p><a class="btn primary" href="index.html#/finder">Browse the catalogue</a> <a class="btn" href="cameras.html">All cameras</a></p>
 </section></main>
 ${footer(meta, "")}`,
   });

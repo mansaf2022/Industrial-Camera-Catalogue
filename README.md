@@ -59,8 +59,17 @@ Status per camera: **Meets** (all pass), **Meets, with a caution** (a warning su
 shutter), **Can't tell** (a needed spec isn't published), **Doesn't meet** (any check fails).
 Focal length uses `f ≈ sensor width × WD ÷ FOV` and is labelled approximate.
 
+## Questionnaire ("Find a camera")
+- `public/js/find/questions.js`: steps, questions, and which industry or task makes a question matter.
+- `public/js/find/engine.js`: the selection rules (pure functions, tested in `tests/find.test.mjs`). Sizing comes from `calc.js`.
+- `public/js/ui/find.js`: the pages.
+- Only a miss or a wrong camera type removes a camera. A missing value shows as "ask the maker".
+- Two facts are read from text because the data has no column for them: the IP rating (from `notes`) and special
+  sensors such as SWIR, UV and polarisation (from the model, sensor and `notes`). Keep those phrases when editing.
+
 ## Routes
 - `#/finder?cat=…&b=…&q=…&s=…` – browse and filter
+- `#/find/<step>?…`, `#/find/result?…` – questionnaire ("Find a camera") and its shortlist, answers in the link
 - `#/wizard?app=2d|code|line|3d&…` – requirement in, ranked cameras out
 - `#/camera/<id>?app=…&…` – one camera with live calculation
 

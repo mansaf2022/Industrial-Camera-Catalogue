@@ -1,11 +1,14 @@
-// App shell: loads the generated data and routes between three views (all state is in the URL hash):
+// App shell: loads the generated data and routes between the views (all state is in the URL hash):
 //   #/finder?cat=area&b=basler,cognex&q=imx&s=fps.desc   browse and filter
+//   #/find/2?task=defect&w=200…                        questionnaire step
+//   #/find/result?…                                      shortlist with reasons
 //   #/wizard?app=2d&w=200&h=150&f=0.5...                  requirement -> ranked cameras
 //   #/camera/<id>?app=2d&w=...                            one camera, live calculation
 import { CATEGORIES, esc } from "./util.js";
 import { initTheme } from "./ui/theme.js";
 import { renderFilters, applyFilters, emptyFilters, activeCount } from "./ui/filters.js";
 import { renderTable, sortRows, COLSETS } from "./ui/table.js";
+import { renderFind } from "./ui/find.js";
 import { renderWizard } from "./ui/wizard.js";
 import { renderCamera, appsFor } from "./ui/detail.js";
 import { normalise, fromQuery, toQuery, saveReq, loadReq } from "./ui/reqform.js";
@@ -16,6 +19,7 @@ const state = { cat: "all", sort: null, f: emptyFilters(), open: new Set() };
 let cameras = [], brands = [], brandMap = new Map(), camMap = new Map(), S = null;
 let lastList = "#/finder";
 let currentView = "finder";
+let findShown = null; // the questionnaire step on screen, to move focus only when it changes
 const brandOf = (c) => brandMap.get(c.brand) || { name: c.brand, colour_hex: "#888888" };
 const SITE = "Industrial Camera Catalogue";
 
@@ -70,7 +74,8 @@ function parseHash() {
 function route() {
   const { view, arg, params } = parseHash();
   toggleDrawer(false);
-  if (view === "wizard") showWizard(params);
+  if (view === "find") showFind(arg, params);
+  else if (view === "wizard") showWizard(params);
   else if (view === "compare") showCompare(params, true);
   else if (view === "camera" && camMap.has(arg)) showCamera(camMap.get(arg), params);
   else { if (view === "camera") history.replaceState(null, "", "#/finder"); showFinder(params); }
@@ -79,7 +84,8 @@ function route() {
 }
 function showView(name) {
   currentView = name;
-  for (const v of ["finder", "wizard", "camera", "compare"]) $(`#view-${v}`).hidden = v !== name;
+  if (name !== "find") findShown = null;
+  for (const v of ["find", "finder", "wizard", "camera", "compare"]) $(`#view-${v}`).hidden = v !== name;
   document.querySelectorAll(".nav a").forEach((a) => a.setAttribute("aria-current", a.dataset.view === name ? "page" : "false"));
 }
 const drawTray = () => renderTray($("#tray"), { camMap, brandOf, hidden: currentView === "compare" });
@@ -142,10 +148,24 @@ function currentReq(params, allowedApps) {
   return normalise(app || "2d", partial, S);
 }
 
+// ---------- questionnaire ----------
+function showFind(step, params) {
+  const now = step === "result" ? "result" : step || "1", before = findShown;
+  showView("find");
+  document.title = `${now === "result" ? "Your camera shortlist" : "Find a camera for your project"} · ${SITE}`;
+  renderFind($("#view-find"), { step: now, params, cameras, brandOf, S, setHash, onCompare: (ids) => { replacePinned(ids); location.hash = `#/compare?ids=${ids.map(encodeURIComponent).join(",")}`; } });
+  if (now === "result") lastList = location.hash;
+  const strip = $("#view-find .steps"), current = strip.querySelector("[aria-current]"); // on a phone the steps scroll sideways
+  strip.scrollLeft = current.getBoundingClientRect().left - strip.getBoundingClientRect().left - 12;
+  if (before !== now) scrollTo(0, 0);
+  if (before && before !== now) $("#find-title").focus({ preventScroll: true });
+  findShown = now;
+}
+
 // ---------- wizard ----------
 function showWizard(params) {
   showView("wizard");
-  document.title = `Requirements wizard · ${SITE}`;
+  document.title = `Camera calculator · ${SITE}`;
   const draw = (req) => {
     saveReq(req);
     setHash(`#/wizard?${toQuery(req)}`);

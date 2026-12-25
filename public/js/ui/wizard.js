@@ -49,7 +49,7 @@ function issueText(x) { return `${x.label}: ${x.value}${x.need ? ` (need ${x.nee
 
 export function renderWizard(root, { cameras, brandOf, S, req, onReq, href }) {
   root.innerHTML = `
-    <div class="page-head"><h2>Requirements wizard</h2><p class="muted">Describe the job. Every camera of the right type is checked and ranked. Click one for the full calculation.</p></div>
+    <div class="page-head"><h2>Calculator</h2><p class="muted">Enter exact figures. Every camera of the right type is checked and ranked. New to cameras? <a href="#/find">Answer a few questions</a> instead.</p></div>
     <div class="app-pick" role="radiogroup" aria-label="Application">
       ${Object.entries(APPS).map(([k, a]) => `<button type="button" role="radio" aria-checked="${k === req.app}" data-app="${k}" class="app-card">
         <strong>${esc(a.label)}</strong><span>${esc(APP_HELP[k])}</span><small>${a.cats.map(catLabel).join(" · ")}</small></button>`).join("")}

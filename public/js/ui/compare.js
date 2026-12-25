@@ -114,7 +114,7 @@ const ROWS = [
 export function renderCompare(root, { cams, brandOf, S, req, wizardHref, onRemove }) {
   if (cams.length === 0) {
     root.innerHTML = `<div class="page-head"><h2>Compare</h2></div>
-      <p class="empty">Nothing to compare yet. Use <strong>+ Compare</strong> in the Finder, the wizard or a camera page to pin up to ${MAX} cameras.</p>`;
+      <p class="empty">Nothing to compare yet. Use <strong>+ Compare</strong> in the catalogue, a shortlist or a camera page to pin up to ${MAX} cameras.</p>`;
     return;
   }
   const reqApps = req ? APPS[req.app] : null;
@@ -146,7 +146,7 @@ export function renderCompare(root, { cams, brandOf, S, req, wizardHref, onRemov
   }).join("");
 
   const reqRows = req ? `
-    <tr class="group"><th colspan="${cams.length + 1}">Against your requirement: ${esc(reqApps.label)} <a class="no-print" href="${wizardHref}">edit in wizard</a></th></tr>
+    <tr class="group"><th colspan="${cams.length + 1}">Against your requirement: ${esc(reqApps.label)} <a class="no-print" href="${wizardHref}">edit in the calculator</a></th></tr>
     <tr><th scope="row">Result</th>${evals.map((e, i) => `<td>${e ? badge(e.status) : `<span class="muted">Not this type of camera (${esc(catLabel(cams[i].category))})</span>`}</td>`).join("")}</tr>
     ${checkKeys.map(([key, label]) => `<tr><th scope="row">${esc(label)}</th>${evals.map((e) => {
       const x = e?.checks.find((k) => k.key === key);
