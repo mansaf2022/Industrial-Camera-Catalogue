@@ -27,6 +27,7 @@
   })();
 </script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
@@ -50,6 +51,48 @@
 
 <div id="main" tabindex="-1">
   <div id="view-finder">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-in">
+        <div>
+          <h2 id="hero-title">Choose an industrial camera on its specifications</h2>
+          <p>Area scan, line scan, smart, 3D and code-reading cameras from every listed brand in one table. Each row links to the document its figures came from.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#/wizard">Size a camera for my job</a>
+            <button type="button" class="btn" id="hero-browse">Browse the catalogue</button>
+          </div>
+        </div>
+        <!-- Generic camera, no brand. The figures are one worked example: 200 mm / 0.5 mm x 3 px = 1200 px (calc.js, 2D inspection). -->
+        <svg viewBox="0 0 640 420" role="img" aria-label="Example: a camera 500 mm above a part sees a 200 mm wide field. Finding a 0.5 mm feature needs at least 1200 pixels across.">
+          <defs>
+            <linearGradient id="h-body" x1="0" x2="1"><stop offset="0" stop-color="#6B717D"/><stop offset=".3" stop-color="#4B505A"/><stop offset="1" stop-color="#2B2E35"/></linearGradient>
+            <linearGradient id="h-lens" x1="0" x2="1"><stop offset="0" stop-color="#2A2D33"/><stop offset=".28" stop-color="#7C838F"/><stop offset=".5" stop-color="#3D4149"/><stop offset="1" stop-color="#1F2126"/></linearGradient>
+            <linearGradient id="h-cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FA6D9" stop-opacity=".5"/><stop offset="1" stop-color="#8FA6D9" stop-opacity=".08"/></linearGradient>
+            <linearGradient id="h-part" x1="0" x2="1"><stop offset="0" stop-color="#D9DCE1"/><stop offset=".55" stop-color="#A5ABB6"/><stop offset="1" stop-color="#777E8B"/></linearGradient>
+            <linearGradient id="h-edge" x1="0" x2="1"><stop offset="0" stop-color="#8A909C"/><stop offset="1" stop-color="#484D57"/></linearGradient>
+          </defs>
+          <path d="M160 296H440L520 376H80Z" fill="#24272D"/>
+          <ellipse cx="306" cy="350" rx="132" ry="27" fill="#101216"/>
+          <path d="M176 328v13a124 26 0 0 0 248 0v-13Z" fill="url(#h-edge)"/>
+          <ellipse cx="300" cy="328" rx="124" ry="26" fill="url(#h-part)"/>
+          <ellipse cx="300" cy="327" rx="58" ry="12.5" fill="#6A707C"/><ellipse cx="300" cy="323" rx="58" ry="12.5" fill="#C9CDD4"/>
+          <ellipse cx="300" cy="323" rx="32" ry="7" fill="#17191D"/>
+          <g fill="#2A2D33"><ellipse cx="208" cy="328" rx="10" ry="3.4"/><ellipse cx="392" cy="328" rx="10" ry="3.4"/><ellipse cx="248" cy="311" rx="9" ry="3"/><ellipse cx="352" cy="311" rx="9" ry="3"/><ellipse cx="248" cy="345" rx="10" ry="3.4"/><ellipse cx="352" cy="345" rx="10" ry="3.4"/></g>
+          <path d="M282 152H318L520 376H80Z" fill="url(#h-cone)"/>
+          <path d="M282 152L80 376M318 152L520 376M288 152L160 296M312 152L440 296" stroke="#8FA6D9" stroke-opacity=".55" fill="none"/>
+          <g fill="none" stroke="#F2F2EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M100 356L80 376H116M484 376H520L500 356M178 296H160L150 306M422 296H440L450 306"/></g>
+          <path d="M284 6h10v16h-10zM306 6h10v16h-10z" fill="#7C838F"/>
+          <rect x="246" y="20" width="108" height="76" rx="5" fill="url(#h-body)"/><path d="M251 20.5H349" stroke="#A9AEB8"/>
+          <path d="M258 34v48M266 34v48M274 34v48" stroke="#2B2E35" stroke-width="2.5"/><circle cx="340" cy="34" r="3" fill="#8FA6D9"/>
+          <rect x="266" y="96" width="68" height="10" fill="#1F2126"/><rect x="262" y="104" width="76" height="26" rx="3" fill="url(#h-lens)"/>
+          <path d="M270 106v22M278 106v22M286 106v22M294 106v22M302 106v22M310 106v22M318 106v22M326 106v22M333 106v22" stroke="#17191D" stroke-opacity=".6" stroke-width="1.5"/>
+          <path d="M268 130H332L328 150H272Z" fill="url(#h-lens)"/><ellipse cx="300" cy="150" rx="28" ry="5" fill="#8FA6D9"/><ellipse cx="292" cy="149" rx="10" ry="2" fill="#F2F2EF" opacity=".7"/>
+          <g stroke="#A9AEB8" fill="none"><path d="M552 150V328M546 150H558M546 328H558M80 394H520M80 388V400M520 388V400M352 345L372 285H462"/><circle cx="352" cy="345" r="15" stroke="#F2F2EF" stroke-width="2"/></g>
+          <text x="564" y="235" class="dim">Distance</text><text x="564" y="254">500 mm</text>
+          <text x="300" y="414" text-anchor="middle">200 mm field, at least 1200 px</text>
+          <text x="470" y="281" class="dim">Feature</text><text x="470" y="299">0.5 mm</text>
+        </svg>
+      </div>
+    </section>
     <nav class="tabs" id="tabs" role="tablist" aria-label="Camera category"></nav>
     <div class="layout">
       <aside class="filters" id="filters" aria-label="Filters">
@@ -61,7 +104,6 @@
         <div class="results-bar">
           <button type="button" class="btn" id="filters-toggle" aria-controls="filters" aria-expanded="false">Filters</button>
           <p id="status" role="status" aria-live="polite">Loading cameras…</p>
-          <a class="btn primary push" href="#/wizard">Size a camera for my job →</a>
         </div>
         <div class="table-wrap">
           <table id="results-table" class="results"></table>

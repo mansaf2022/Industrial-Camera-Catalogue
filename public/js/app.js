@@ -51,6 +51,10 @@ async function main() {
   $("#filters-toggle").addEventListener("click", () => toggleDrawer());
   $("#filters-close").addEventListener("click", () => toggleDrawer(false));
   $("#scrim").addEventListener("click", () => toggleDrawer(false));
+  $("#hero-browse").addEventListener("click", () => {
+    $("#tabs").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    $("#results").focus({ preventScroll: true });
+  });
   addEventListener("keydown", (e) => { if (e.key === "Escape") toggleDrawer(false); });
   addEventListener("hashchange", route);
   route();
@@ -190,6 +194,8 @@ function showFinder(params) {
   (params.get("b") || "").split(",").filter((id) => brandMap.has(id)).forEach((id) => state.f.brands.add(id));
   const [key, dir] = (params.get("s") || "").split(".");
   state.sort = key ? { key, dir: dir === "desc" ? "desc" : "asc" } : null;
+  // The hero is for the plain start page. A shared link to a filtered list opens straight on the list.
+  $("#hero").hidden = params.size > 0;
   renderTabs();
   renderAll(true);
 }
@@ -208,7 +214,7 @@ function renderTabs() {
   tabs.innerHTML = CATEGORIES.map((c) => {
     const n = c.id === "all" ? cameras.length : cameras.filter((x) => x.category === c.id).length;
     const on = c.id === state.cat;
-    return `<button type="button" role="tab" id="tab-${c.id}" aria-selected="${on}" aria-controls="results" tabindex="${on ? 0 : -1}" data-cat="${c.id}"${n ? "" : " disabled"}>${c.label} <span class="count">${n}</span></button>`;
+    return `<button type="button" role="tab" id="tab-${c.id}" aria-selected="${on}" aria-controls="results" tabindex="${on ? 0 : -1}" data-cat="${c.id}"${n ? "" : " disabled"}>${c.label} <span class="count">${n.toLocaleString("en")}</span></button>`;
   }).join("");
   const btns = [...tabs.querySelectorAll("button")];
   btns.forEach((b) => b.addEventListener("click", () => selectCat(b.dataset.cat)));
